@@ -19,6 +19,11 @@
 - **[爱刷题 OJ](https://github.com/gaoxinxin98-t/oj-project)** — 从 0 到 1 独立开发并部署上线的在线判题平台，Spring Cloud + Spring AI + RAG，支持代码沙箱判题与 AI 辅助答题。在线演示：http://82.157.81.129
 - **[Spring AI / MCP 实践](https://github.com/gaoxinxin98-t/spring-ai-project)** — MCP 客户端与服务端（SSE / STDIO）实现，支撑企业级 AI 工具调用的技术验证
 
+## 在线演示
+
+- **爱刷题 OJ**：http://82.157.81.129 （手机号任意填写，先点“获取验证码”，验证码统一 123456）
+- **TtAgent AI 知识库**：http://82.157.81.129:8081 （RAG 知识库问答系统，已部署上线）
+
 ## 实习亮点
 
 - 南方电网输电运维系统：独立交付达梦数据库只读智能问数 MCP 服务（Spring Boot + Spring AI，7 个工具）；将 5 类 MCP 工具接入 Dify，响应体积压缩 92%；元数据规则引擎完成 1096 条线路评估，耗时从 25 分钟降到 24 秒
